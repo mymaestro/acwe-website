@@ -1067,6 +1067,10 @@
             ],
             "description": "The CAPTCHA module provides this feature to virtually any user facing web form on a Drupal site.",
             "homepage": "https://www.drupal.org/project/captcha",
+            "keywords": [
+                "Access control",
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/captcha",
                 "issues": "https://www.drupal.org/project/issues/captcha"
@@ -4034,17 +4038,17 @@
         },
         {
             "name": "drupal/modeler_api",
-            "version": "1.1.7",
+            "version": "1.1.8",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/modeler_api.git",
-                "reference": "1.1.7"
+                "reference": "1.1.8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/modeler_api-1.1.7.zip",
-                "reference": "1.1.7",
-                "shasum": "e479019d34ec8c61d0b19a5e8d90b75677da753f"
+                "url": "https://ftp.drupal.org/files/projects/modeler_api-1.1.8.zip",
+                "reference": "1.1.8",
+                "shasum": "d4e9bcdb780aad406b885cda790e4dc4417a22d5"
             },
             "require": {
                 "drupal/core": "^11.3 || ^12.0",
@@ -4053,8 +4057,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.1.7",
-                    "datestamp": "1789545358",
+                    "version": "1.1.8",
+                    "datestamp": "1796134604",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4081,11 +4085,15 @@
             ],
             "description": "Provides an API for modules to use modelers like BPMN.iO",
             "homepage": "https://www.drupal.org/project/modeler_api",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
             "support": {
                 "source": "https://drupal.org/project/modeler_api",
                 "issues": "https://drupal.org/project/issues/modeler_api"
             },
-            "published-time": "2026-09-16T07:55:38+00:00"
+            "published-time": "2026-12-01T14:16:24+00:00"
         },
         {
             "name": "drupal/panels",
@@ -4803,30 +4811,30 @@
         },
         {
             "name": "drupal/symfony_mailer_lite",
-            "version": "2.0.4",
+            "version": "2.0.5",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/symfony_mailer_lite.git",
-                "reference": "2.0.4"
+                "reference": "2.0.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/symfony_mailer_lite-2.0.4.zip",
-                "reference": "2.0.4",
-                "shasum": "933e32f8498bffda95773ecbda130df2c18a2c43"
+                "url": "https://ftp.drupal.org/files/projects/symfony_mailer_lite-2.0.5.zip",
+                "reference": "2.0.5",
+                "shasum": "56cb4992f18d1499239cf3926a78c46224f74094"
             },
             "require": {
-                "drupal/core": "^10.1 || ^11",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "drupal/mailsystem": "^4.4",
                 "html2text/html2text": "^4.0.1",
-                "symfony/mailer": "^6.4 || ^7.1",
+                "symfony/mailer": "^6.4 || ^7.1 || ^8",
                 "tijsverkoyen/css-to-inline-styles": "^2.2"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.4",
-                    "datestamp": "1762365957",
+                    "version": "2.0.5",
+                    "datestamp": "1796132746",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4852,7 +4860,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/symfony_mailer_lite"
             },
-            "published-time": "2025-11-05T18:05:52+00:00"
+            "published-time": "2026-12-01T13:45:26+00:00"
         },
         {
             "name": "drupal/token",
@@ -5045,17 +5053,17 @@
         },
         {
             "name": "drupal/upgrade_status",
-            "version": "5.0.0",
+            "version": "5.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/upgrade_status.git",
-                "reference": "5.0.0"
+                "reference": "5.1.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/upgrade_status-5.0.0.zip",
-                "reference": "5.0.0",
-                "shasum": "01bafd24c5bf6f1cf9bc928185c945f1e7c94b0c"
+                "url": "https://ftp.drupal.org/files/projects/upgrade_status-5.1.0.zip",
+                "reference": "5.1.0",
+                "shasum": "c14d73b46c9d9ecea420f2cb8398a6e7e3f2985e"
             },
             "require": {
                 "drupal/core": "^10.4 || ^11 || ^12",
@@ -5070,8 +5078,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "5.0.0",
-                    "datestamp": "1794828608",
+                    "version": "5.1.0",
+                    "datestamp": "1796198853",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5097,7 +5105,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/upgrade_status"
             },
-            "published-time": "2026-11-16T11:29:47+00:00"
+            "published-time": "2026-12-02T08:07:12+00:00"
         },
         {
             "name": "drupal/views_bulk_edit",
@@ -5408,16 +5416,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.0",
+            "version": "7.17.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654"
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f61ba5ea0a55032a55ddbb72cab7d307c1043654",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
                 "shasum": ""
             },
             "require": {
@@ -5516,7 +5524,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
             },
             "funding": [
                 {
@@ -5532,8 +5540,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:49:11+00:00",
-            "published-time": "2026-11-22T16:50:19+00:00"
+            "time": "2026-12-01T23:28:22+00:00",
+            "published-time": "2026-12-01T23:29:35+00:00"
         },
         {
             "name": "guzzlehttp/promises",
