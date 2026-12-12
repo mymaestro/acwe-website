@@ -16,6 +16,7 @@
     ],
     "require": {
         "composer/installers": "^2.3",
+        "cweagans/composer-patches": "^2.0",
         "doctrine/annotations": "^2.0",
         "drupal-eca-recipe/eca_lib_0024": "^3.1",
         "drupal/admin_toolbar": "^3.6",
@@ -80,6 +81,7 @@
     "config": {
         "allow-plugins": {
             "composer/installers": true,
+            "cweagans/composer-patches": true,
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
@@ -99,6 +101,11 @@
         }
     },
     "extra": {
+        "patches": {
+            "drupal/login_destination": {
+                "Fix toolbar link builder service for Drupal 11.5.0": "patches/login-destination-d115.patch"
+            }
+        },
         "drupal-scaffold": {
             "locations": {
                 "web-root": "./"
