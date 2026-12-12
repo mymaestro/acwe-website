@@ -14,7 +14,7 @@ dependencies:
     - media
     - node
     - smart_date
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: OEEnRQIjfIaCFRsz8U3VqDrE82ltQKlo8wNbQJRZXu0
@@ -737,6 +737,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -783,6 +785,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''

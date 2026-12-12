@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.sponsor.field_tags
     - node.type.sponsor
   module:
-    - text
+    - text_with_summary
     - user
 id: node.sponsor.teaser
 targetEntityType: node

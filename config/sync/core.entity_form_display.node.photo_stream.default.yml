@@ -12,7 +12,7 @@ dependencies:
     - comment
     - image
     - path
-    - text
+    - text_with_summary
 id: node.photo_stream.default
 targetEntityType: node
 bundle: photo_stream

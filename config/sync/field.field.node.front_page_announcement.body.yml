@@ -8,7 +8,7 @@ dependencies:
     - filter.format.full_html
     - node.type.front_page_announcement
   module:
-    - text
+    - text_with_summary
 id: node.front_page_announcement.body
 field_name: body
 entity_type: node

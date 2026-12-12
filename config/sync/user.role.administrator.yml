@@ -19,7 +19,7 @@ dependencies:
     - block
     - comment
     - contact
-    - context_ui
+    - context
     - contextual
     - filter
     - image

@@ -22,7 +22,7 @@ dependencies:
     - comment
     - contact
     - content_moderation
-    - context_ui
+    - context
     - contextual
     - dashboard
     - easy_email

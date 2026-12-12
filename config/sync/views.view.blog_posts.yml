@@ -11,7 +11,7 @@ dependencies:
   module:
     - media
     - node
-    - text
+    - text_with_summary
     - user
 id: blog_posts
 label: 'Blog posts'

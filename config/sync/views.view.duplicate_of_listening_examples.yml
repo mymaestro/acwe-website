@@ -11,7 +11,7 @@ dependencies:
   module:
     - node
     - taxonomy
-    - text
+    - text_with_summary
     - user
 id: duplicate_of_listening_examples
 label: Seasons

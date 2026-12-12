@@ -17,7 +17,7 @@ dependencies:
     - path
     - smart_date
     - smart_date_recur
-    - text
+    - text_with_summary
 id: node.date.default
 targetEntityType: node
 bundle: date

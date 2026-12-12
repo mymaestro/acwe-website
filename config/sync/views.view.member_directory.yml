@@ -5,6 +5,7 @@ dependencies:
   config:
     - system.menu.main
   module:
+    - options
     - user
 id: member_directory
 label: 'Member Directory'

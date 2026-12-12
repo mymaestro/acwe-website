@@ -1,0 +1,17 @@
+{
+    "_hash": "54efbf79ef2ab5db8b7924ca176630cea93ec3bba51cf7c4bcf8cc9686ef07bf",
+    "patches": {
+        "drupal/login_destination": [
+            {
+                "package": "drupal/login_destination",
+                "description": "Fix toolbar link builder service for Drupal 11.5.0",
+                "url": "patches/login-destination-d115.patch",
+                "sha256": "837db746b5cc863d73edec08e2a104bb3981591169e01c4b48c4f20ef96c8baa",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ]
+    }
+}

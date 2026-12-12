@@ -10,7 +10,7 @@ dependencies:
   module:
     - comment
     - path
-    - text
+    - text_with_summary
 id: node.forum.default
 targetEntityType: node
 bundle: forum

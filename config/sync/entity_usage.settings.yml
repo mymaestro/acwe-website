@@ -1,1 +1,77 @@
-local_task_enabled_entity_types: {  }
+local_task_enabled_entity_types:
+  - block_content
+  - media
+  - node
+  - taxonomy_term
+track_enabled_source_entity_types:
+  - block_content
+  - comment
+  - contact_message
+  - content_moderation_state
+  - easy_email
+  - file
+  - group
+  - group_config_wrapper
+  - group_relationship
+  - media
+  - menu_link_content
+  - message
+  - node
+  - paragraphs_library_item
+  - path_alias
+  - profile
+  - shortcut
+  - smart_date_override
+  - smart_date_rule
+  - taxonomy_term
+track_enabled_target_entity_types:
+  - block_content
+  - captcha_point
+  - comment
+  - contact_message
+  - content_moderation_state
+  - easy_email
+  - group
+  - group_config_wrapper
+  - group_relationship
+  - media
+  - menu_link_content
+  - message
+  - node
+  - paragraphs_library_item
+  - path_alias
+  - profile
+  - recaptcha_v3_action
+  - responsive_image_style
+  - shortcut
+  - smart_date_override
+  - smart_date_rule
+  - taxonomy_term
+track_enabled_plugins:
+  - block_field
+  - ckeditor_image
+  - dynamic_entity_reference
+  - entity_embed
+  - entity_reference
+  - html_link
+  - layout_builder
+  - link
+  - linkit
+  - media_embed
+track_enabled_base_fields: false
+site_domains:
+  -
+    host: acwe.org
+    path: ''
+  -
+    host: www.acwe.org
+    path: ''
+  -
+    host: acwe-dev.local
+    path: ''
+  -
+    host: acwe-prod.local
+    path: ''
+edit_warning_message_entity_types: {  }
+delete_warning_message_entity_types: {  }
+usage_controller_items_per_page: 25

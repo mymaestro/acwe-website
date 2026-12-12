@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.photo_stream
   module:
-    - text
+    - text_with_summary
 id: node.photo_stream.body
 field_name: body
 entity_type: node

@@ -189,6 +189,7 @@ content:
     region: content
 hidden:
   blog__personal_blog_link: true
+  created: true
   field_member_status: true
   field_primary_section: true
   user_profile_profiles: true

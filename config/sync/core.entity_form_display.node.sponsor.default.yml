@@ -12,7 +12,7 @@ dependencies:
   module:
     - image
     - path
-    - text
+    - text_with_summary
 id: node.sponsor.default
 targetEntityType: node
 bundle: sponsor
