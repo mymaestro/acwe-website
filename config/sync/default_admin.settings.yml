@@ -1,5 +1,5 @@
 _core:
-  default_config_hash: c8aZhkIY8zHUo0_UOll4vVs_l48dHL_gBqbvfuAM0Rs
+  default_config_hash: oeIBkii0Q6H6mzZD2YTleLnFdK4bGITwm3E5rei7wpI
 favicon:
   use_default: true
 features:
@@ -13,14 +13,11 @@ third_party_settings:
   shortcut:
     module_link: true
 preset_accent_color: light_blue
-preset_focus_color: gin
-enable_darkmode: auto
-classic_toolbar: new
-secondary_toolbar_frontend: true
+preset_focus_color: default
+enable_dark_mode: auto
 high_contrast_mode: true
 accent_color: ''
 focus_color: ''
 layout_density: medium
 show_description_toggle: true
 show_user_theme_settings: false
-sticky_action_buttons: false
