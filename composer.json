@@ -45,7 +45,6 @@
         "drupal/flood_control": "^3.0",
         "drupal/forum": "^1.0",
         "drupal/gin": "^5.0",
-        "drupal/gin_toolbar": "3.0.3",
         "drupal/group": "^3.3",
         "drupal/honeypot": "^2.2",
         "drupal/image_style_warmer": "^1.3",
