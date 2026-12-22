@@ -126,7 +126,6 @@ module:
   paragraphs: 11
   standard: 1000
 theme:
-  olivero: 0
   bootstrap_barrio: 0
   acwe2025_bootstrap: 0
   easy_email_theme: 0
