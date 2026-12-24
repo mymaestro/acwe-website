@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "401bbe07171e065513ccf5f8d7934534",
+    "content-hash": "69b37f62c6bc4ecce4dad4ea934c019d",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -3038,32 +3038,29 @@
         },
         {
             "name": "drupal/group",
-            "version": "3.4.0",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/group.git",
-                "reference": "3.4.0"
+                "reference": "4.0.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/group-3.4.0.zip",
-                "reference": "3.4.0",
-                "shasum": "cdf02e722098c68889d7a87628b44efa33332c7e"
+                "url": "https://ftp.drupal.org/files/projects/group-4.0.0.zip",
+                "reference": "4.0.0",
+                "shasum": "27188ed71cf963409ec0f3857be6eea9f44b1c74"
             },
             "require": {
-                "drupal/core": "^11.4",
-                "drupal/entity": "^1.2",
-                "drupal/flexible_permissions": "^2.0"
+                "drupal/core": "^11.4 || ^12"
             },
             "require-dev": {
-                "drupal/variationcache": "^1.5",
                 "jangregor/phpstan-prophecy": "^2.0"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.4.0",
-                    "datestamp": "1797262979",
+                    "version": "4.0.0",
+                    "datestamp": "1797256183",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3095,7 +3092,7 @@
                 "source": "https://git.drupalcode.org/project/group",
                 "issues": "https://drupal.org/project/issues/group"
             },
-            "published-time": "2026-12-14T15:41:37+00:00"
+            "published-time": "2026-12-14T13:49:23+00:00"
         },
         {
             "name": "drupal/history",

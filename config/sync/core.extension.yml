@@ -53,7 +53,6 @@ module:
   field_ui: 0
   file: 0
   filter: 0
-  flexible_permissions: 0
   flood_control: 0
   gnode: 0
   group: 0

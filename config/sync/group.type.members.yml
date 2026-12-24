@@ -7,5 +7,4 @@ label: Members
 description: 'Members area group just for controlling access to content for authenticated users.'
 new_revision: true
 creator_membership: true
-creator_wizard: true
 creator_roles: {  }
