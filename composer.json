@@ -42,7 +42,6 @@
         "drupal/entity": "^1.4",
         "drupal/entity_usage": "^5.0",
         "drupal/field_group": "^4.0",
-        "drupal/flexible_permissions": "^2.0",
         "drupal/flood_control": "^3.0",
         "drupal/forum": "^1.0",
         "drupal/gin": "^5.0",
